@@ -1,0 +1,8 @@
+{
+  "name": "Remix Rabina Mahato",
+  "description": "Responsive multi-page bridal, engagement, party, and editorial makeup portfolio and academy website for Rabina Mahato, built with React, Vite, Tailwind CSS, Framer Motion, HashRouter, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
